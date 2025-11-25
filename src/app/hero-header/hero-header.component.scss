@@ -1,0 +1,270 @@
+.hero-fresh {
+  position: relative;
+  padding: 120px 20px 180px;
+  text-align: center;
+  background: linear-gradient(135deg, #ffb347, #ffcc33);
+  overflow: hidden;
+  color: #fff;
+
+  .tag {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.25);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .title {
+    font-size: 52px;
+    font-weight: 900;
+    line-height: 1.15;
+    margin: 0;
+
+    .highlight {
+      color: #2b2b2b;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+  }
+
+  .coming {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #2b2b2b;
+  }
+
+  .about {
+    max-width: 740px;
+    margin: 20px auto;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #222;
+    font-weight: 500;
+  }
+
+  .action-row {
+    margin-top: 28px;
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+
+    .btn {
+      padding: 14px 28px;
+      border-radius: 30px;
+      font-size: 17px;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .order {
+      background: #0f8a33;
+      color: #fff;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.18);
+
+      &:hover {
+        background: #0c6f29;
+      }
+    }
+
+    .outline {
+      background: rgba(255, 255, 255, 0.25);
+      border: 2px solid white;
+      color: white;
+
+      &:hover {
+        background: rgba(255,255,255,0.35);
+      }
+    }
+  }
+
+  /* Decorative mango/leaf images */
+  .decor {
+    position: absolute;
+    pointer-events: none;
+
+    &.decor-top-left {
+      top: 40px;
+      left: 30px;
+      width: 120px;
+      opacity: 0.9;
+    }
+
+    &.decor-top-right {
+      top: 60px;
+      right: 40px;
+      width: 140px;
+      opacity: 0.9;
+    }
+
+    &.decor-bottom {
+      bottom: 0;
+      right: 0;
+      width: 260px;
+      transform: translateY(30%);
+      opacity: 0.85;
+    }
+  }
+
+  /* Curved White Bottom */
+  .curve {
+    position: absolute;
+    bottom: -40px;
+    left: 0;
+    width: 100%;
+    height: 160px;
+    background: white;
+    border-top-left-radius: 50%;
+    border-top-right-radius: 50%;
+  }
+}
+/* Add these styles near the top of hero-header.component.scss */
+
+/* Brand / Tag — premium Gen-Z look */
+.brand-wrap {
+  display: flex;
+  justify-content: center; /* center horizontally inside hero */
+  margin-bottom: 18px;
+}
+
+.brand-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 26px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(255,255,255,0.12), rgba(255,255,255,0.06));
+  backdrop-filter: blur(6px);
+  box-shadow:
+    0 6px 20px rgba(18, 18, 18, 0.10),
+    inset 0 1px 0 rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+  transform: translateY(0);
+  transition: transform 220ms cubic-bezier(.2,.9,.3,1), box-shadow 220ms;
+  cursor: default;
+}
+
+/* Big display wordmark */
+.brand-main {
+  font-family: 'Playfair Display', serif;
+  font-weight: 800;
+  font-size: 34px;           /* large, adjust for your layout */
+  letter-spacing: 1px;
+  color: #ffffff;
+  text-shadow: 0 6px 18px rgba(0,0,0,0.18);
+  line-height: 1;
+}
+
+/* Small subtitle */
+.brand-sub {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.95);
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.06);
+  box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+}
+
+/* micro hover effect (desktop) */
+.brand-pill:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 14px 40px rgba(18, 18, 18, 0.18),
+    inset 0 1px 0 rgba(255,255,255,0.06);
+}
+
+/* responsive scale-down */
+@media (max-width: 900px) {
+  .brand-main { font-size: 28px; }
+  .brand-pill { padding: 10px 18px; }
+  .brand-sub { font-size: 12px; padding: 5px 8px; }
+}
+.store-block {
+  margin-top: 20px;
+  text-align: center;
+
+  .store-intro {
+    font-size: 18px;
+    font-weight: 700;
+    color: #2b2b2b;
+    margin-bottom: 10px;
+  }
+
+  .store-badges {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  .badge img {
+    height: 48px;     /* perfect size */
+    transition: transform 0.2s ease, filter 0.3s ease;
+    filter: drop-shadow(0 4px 10px rgba(0,0,0,0.15));
+  }
+
+  .badge img:hover {
+    transform: translateY(-4px);
+    filter: drop-shadow(0 6px 20px rgba(0,0,0,0.25));
+  }
+}
+
+@media (max-width: 520px) {
+  .store-block .badge img {
+    height: 44px;
+  }
+}
+/* BRAND WRAPPER */
+.brand-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+/* MAIN PILL */
+.brand-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 32px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);
+}
+
+/* 🔥 A FARMERS APP — MOST IMPORTANT */
+.brand-sub-bold {
+  font-family: 'Poppins', sans-serif;
+  font-size: 22px;
+  font-weight: 900;
+  text-transform: uppercase;
+  color: #0c7d39; /* leafy premium green */
+  letter-spacing: 1px;
+  text-shadow: 0 3px 10px rgba(0,0,0,0.12);
+  white-space: nowrap;
+}
+
+/* GROLOCAL — smaller supporting text */
+.brand-main-small {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  opacity: 0.9;
+  text-shadow: 0 3px 10px rgba(0,0,0,0.18);
+  white-space: nowrap;
+}
+
+/* Slight hover effect */
+.brand-pill:hover {
+  transform: translateY(-4px);
+  transition: 0.3s ease;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.22);
+}

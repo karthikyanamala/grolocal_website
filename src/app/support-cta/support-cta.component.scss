@@ -1,0 +1,77 @@
+:host { display:block; }
+
+/* section wrapper: orange gradient similar to your design */
+.support-cta {
+  padding: 48px 18px;
+  background: linear-gradient(180deg, #f08b2b 0%, #ec7e2a 100%);
+  color: #08210f;
+}
+
+.support-cta .container {
+  max-width: 980px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 18px 10px;
+}
+
+/* heading */
+.support-cta h2 {
+  font-size: 38px;
+  margin: 6px 0 10px;
+  font-weight: 800;
+  color: #0b2a18; /* darker green for contrast */
+  text-shadow: 0 2px 0 rgba(255,255,255,0.06);
+}
+
+/* lead */
+.support-cta .lead {
+  color: rgba(6,29,14,0.85);
+  max-width: 720px;
+  margin: 0 auto 20px;
+  font-size: 16px;
+}
+
+/* CTA button */
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 28px;
+  background: #16863a; /* green */
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 16px;
+  box-shadow: 0 12px 30px rgba(23,119,56,0.20);
+  cursor: pointer;
+  transform: translateY(0);
+  transition: transform 160ms ease, box-shadow 160ms ease, filter 160ms;
+}
+
+.cta-btn .heart {
+  display:inline-block;
+  width: 28px;
+  height: 28px;
+  line-height: 28px;
+  font-size: 16px;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* micro interaction */
+.cta-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 48px rgba(23,119,56,0.26);
+  filter: brightness(1.03);
+}
+
+/* responsive */
+@media (max-width: 560px) {
+  .support-cta h2 { font-size: 26px; }
+  .cta-btn { width: 100%; justify-content: center; padding: 14px; }
+}

@@ -1,0 +1,23 @@
+<!-- add id="promise" so we can scroll to it -->
+<section id="promise" class="promise-illustrated" aria-labelledby="promise-heading">
+  <img class="decorative-art" [src]="decorative" alt="" aria-hidden="true" />
+
+  <div class="inner" #inner>
+    <header class="ps-head">
+      <h2 id="promise-heading">Our Promise to You</h2>
+      <p class="ps-lead">We farmers deliver directly to you — ensuring quality, freshness, and fair prices for everyone</p>
+    </header>
+
+    <div class="ps-grid" role="list">
+      <article *ngFor="let c of cards; let i = index" role="listitem"
+               class="ps-card" [class.center]="i === 3" [attr.data-index]="i">
+        <div class="ps-icon" aria-hidden="true">
+          <img [src]="c.img" [alt]="c.alt" />
+        </div>
+
+        <h3 class="ps-title">{{ c.title }}</h3>
+        <p class="ps-text">{{ c.text }}</p>
+      </article>
+    </div>
+  </div>
+</section>

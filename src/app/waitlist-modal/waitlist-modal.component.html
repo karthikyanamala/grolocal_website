@@ -1,0 +1,62 @@
+<!-- Waitlist modal -->
+<div class="modal-backdrop" role="dialog" aria-modal="true" (click)="closeModal()">
+  <div class="modal-card" (click)="$event.stopPropagation()">
+    <button class="modal-close" aria-label="Close" (click)="closeModal()">✕</button>
+
+    <div class="modal-grid">
+      <div class="visual">
+        <img src="../../assets/hero-mango.jpg" alt="Mango preview" />
+      </div>
+
+      <div class="form-wrap">
+        <h3>Join the Supporters</h3>
+        <p class="muted">Mango season begins in April — but our work starts months earlier. To care for our trees and bring you the best natural mangoes, we need your support. Share your details and your favourite mango variety.</p>
+
+        <form [formGroup]="form" (ngSubmit)="submit()">
+
+          <label class="field">
+            <span class="label">Full name</span>
+            <input formControlName="name" placeholder="Your full name" />
+            <small class="error" *ngIf="hasErr('name')">Please enter your name</small>
+          </label>
+
+          <label class="field">
+            <span class="label">Phone</span>
+            <input formControlName="phone" placeholder="10-digit phone" />
+            <small class="error" *ngIf="hasErr('phone')">Valid 10-digit phone required</small>
+          </label>
+
+          <label class="field">
+            <span class="label">Pincode</span>
+            <input formControlName="pincode" placeholder="6-digit pincode" />
+            <small class="error" *ngIf="hasErr('pincode')">Valid 6-digit pincode required</small>
+          </label>
+
+          <label class="field">
+            <span class="label">Favourite mango variety</span>
+            <select formControlName="variety">
+              <option value="" disabled>Select variety</option>
+              <option *ngFor="let v of varieties" [value]="v">{{ v }}</option>
+            </select>
+            <small class="error" *ngIf="hasErr('variety')">Please select a variety</small>
+          </label>
+
+          <div class="form-actions">
+            <button class="btn submit" type="submit" [disabled]="submitting">
+              <span *ngIf="!submitting">Send Support</span>
+              <span *ngIf="submitting">Saving…</span>
+            </button>
+            <button type="button" class="btn ghost" (click)="closeModal()">Cancel</button>
+          </div>
+
+          <!-- Success / error messaging -->
+          <div class="msg success" *ngIf="successMessage">{{ successMessage }}</div>
+          <div class="msg error" *ngIf="errorMessage">{{ errorMessage }}</div>
+
+          <!-- Backwards-compat fallback if template still references submitError -->
+          <div class="msg error" *ngIf="submitError && !errorMessage">{{ submitError }}</div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

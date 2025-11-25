@@ -1,0 +1,25 @@
+<section class="problems-section" aria-labelledby="problems-heading">
+  <!-- optional decorative image (placed to the top-right) -->
+  <img class="decoration" [src]="decorative" alt="" aria-hidden="true" />
+
+  <div class="container">
+    <header class="section-head">
+      <h2 id="problems-heading">We're Both Losing</h2>
+      <p class="lead">The current system hurts both farmers and consumers</p>
+    </header>
+
+    <div class="cards">
+      <article class="card">
+        <div class="card-icon" aria-hidden="true">{{ left.emoji }}</div>
+        <h3 class="card-title">{{ left.title }}</h3>
+        <p class="card-body">{{ left.body }}</p>
+      </article>
+
+      <article class="card">
+        <div class="card-icon" aria-hidden="true">{{ right.emoji }}</div>
+        <h3 class="card-title">{{ right.title }}</h3>
+        <p class="card-body">{{ right.body }}</p>
+      </article>
+    </div>
+  </div>
+</section>

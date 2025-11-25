@@ -1,8 +1,4 @@
-import { RenderMode, ServerRoute } from '@angular/ssr';
-
-export const serverRoutes: ServerRoute[] = [
-  {
-    path: '**',
-    renderMode: RenderMode.Prerender
-  }
-];
+// SSR disabled placeholder file
+export default function () {
+  return null;
+}
